@@ -6,4 +6,4 @@
 ## BE
  | [@JiHongKim15](https://github.com/JiHongKim15) `김지홍` |
 |:------:|
-- [BE repository 바로가기]()
+- [BE repository 바로가기](https://github.com/JiHongKim15/clone-reservation-be)
